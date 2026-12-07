@@ -1,4 +1,4 @@
-# 🏮 Fenerci
+#  Fenerci
 
 **Mobil için karanlık atmosferli, 2D bir metroidvania.** Batmış yeraltı şehri *Solgun Derinlik*'te elindeki fenerden başka ışığı olmayan, pelerinli küçük bir yolcusun.
 
@@ -8,7 +8,7 @@ Unity 6 • Android öncelikli • Dokunmatik kontroller • Türkçe
 
 ---
 
-## 🎮 Oyun
+# Oyun
 
 - **Karanlık ve fener:** Tek ışık kaynağın fenerin. Kayıt noktaları fener direği, can göstergen fener alevleri.
 - **Katana:** Yana, yukarı ve aşağı vuruş. Aşağı vuruşla düşmanlardan ve dikenlerden sekebilirsin.
@@ -21,19 +21,19 @@ Unity 6 • Android öncelikli • Dokunmatik kontroller • Türkçe
 
 Ayrıntılı tasarım: **[DESIGN.md](DESIGN.md)**
 
-## 🛠️ Teknik
+# Teknik
 
 - **Motor:** Unity 6 (6000.6.9f1), C#
 - **Özgün içerik:** Karakterler, görseller, sesler ve müzik **koddan üretiliyor**. Dışarıdan alınmış bir görsel veya ses dosyası yok.
 - **Dünya doğrulayıcı:** `Prototip~/araclar/RoomCheck` odaları Unity dışında kontrol eder: kapı hizası, çakışma ve erişilebilirlik.
 
-## 🚀 Projeyi açmak
+# Projeyi açmak
 
 1. [Unity Hub](https://unity.com/download) ile **Unity 6000.6.9f1** kur. Android için *Android Build Support* modülünü de ekle.
 2. Bu depoyu klonla ve Unity Hub'da **Add** ile proje klasörünü aç.
 3. `Assets/Fenerci/Scenes/Main.unity` sahnesini açıp **Play**'e bas.
 
-## 📁 Yapı
+# Yapı
 
 ```
 Assets/Fenerci/
@@ -48,7 +48,7 @@ Assets/Fenerci/
 Prototip~/araclar/RoomCheck/   Dünya doğrulayıcı
 ```
 
-## 🗺️ Yol haritası
+# Yol haritası
 
 - [x] Hareket, katana, menüler, ayarlar, müzik, dokunmatik kontrol
 - [x] Karanlık, ruh/odak/alev, gölge, pençe, harita, 2 boss
